@@ -1,0 +1,3 @@
+Deep_Dense_ising.ipynb
+Deep_Dense_MNIST.ipynb
+Deep_Convolutional_MNIST.ipynb
